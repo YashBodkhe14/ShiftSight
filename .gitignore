@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Created by the notebooks
+output/*
+!output/.gitkeep
